@@ -1,6 +1,6 @@
 # Amazon US News
 
-Updated: 2026-12-23 06:52 UTC
+Updated: 2026-12-24 06:59 UTC
 
 ## Amazon Seller Central policy update
 
@@ -10,8 +10,6 @@ Updated: 2026-12-23 06:52 UTC
   - Published: Fri, 18 Dec 2026 13:12:28 GMT
 - [How UK marketplace sellers can source wholesale perfume they can prove is genuine - Tamebay](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEFFaEtlX01CRjdxdjQ4T2I3QTVrWFByU0pXbXhBYlppd3F1TU9EdnFISFVvUDdxS3VmYVlXOGtiVXd5RTFwSzVnbW43UE5Fcm85dy1pQm9VaXE4YzBlckZLQlpHVHZ6QmZrWk1VVzBYWU9raGlzeGlOUjFIYjkxWU1yQ09icVhacGlaVV85MEVRUXM0NWI5TmZVVUFiZVVPaTN6X3VreEpUSmxCckpseUtTMA?oc=5)
   - Published: Thu, 17 Dec 2026 13:56:42 GMT
-- [Ecommerce News Roundup — December 17, 2026: Afternoon Update - Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MYlp1ckdWdmg3QldpcmNhXzgxeGdTYTBwUVI0Tnl4TU9WRU54M1ZKSFRvNXY0T05QWF9R?oc=5)
-  - Published: Thu, 17 Dec 2026 17:57:03 GMT
 - [How to Set Up Free Shipping on eBay - Technobezz](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1NXRJSW9NR1hYZVM5ZVZUeFdaXzdwekdmZ3hlT0FOVFBxMVZVYjlFS0NPUmdFSHVUcVdEZFVBeHJKdDItckZKSEE4V0ViSC03Z1d2X09kSVNNSDdrZHMtMkI0NFZRbEoxcEpKMFFISQ?oc=5)
   - Published: Tue, 22 Dec 2026 16:44:59 GMT
 
@@ -19,8 +17,6 @@ Updated: 2026-12-23 06:52 UTC
 
 - [Do you have to pay to sell on Amazon? UK seller fees explained for 2026 - WorldFirst](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUhXRHNVWnl3Q010UHo3TXpxUVlDRGZmeExFdDNNTzVYRXdma05sRnlkeDBaYVgyVFFtS0hLT0JEcDNCUWJJQmVaZUl6UUQ0NlR2LUowcDBPVmd3ak5xaHo2RzVHTDBLenpLT2RpWWVkaExEa3BZTUk1MTFnb1VmcnpPV0I4LTZrNlFKN3JDVmNiNGgtZ2hiWg?oc=5)
   - Published: Fri, 18 Dec 2026 16:55:21 GMT
-- [Best sites to sell online: 15 platforms for every type of seller - Hostinger](https://news.google.com/rss/articles/CBMibEFVX3lxTE52X3NDdGlkNVFxQXloX3N3aVNYa1ozbTdXTWdKWTQxdGgxS004YXY3SWhraUNGNGVwbTdxenZZakNnUkZtbEJMdzRWN2FDX0hJTVktQUxaeTFoay1hckNCUEJFSGlpbUtGVWRZMQ?oc=5)
-  - Published: Wed, 16 Dec 2026 08:00:00 GMT
 - [Shopkeeper - Amazon Seller Profit Analytics - yespress.io](https://news.google.com/rss/articles/CBMiREFVX3lxTE9BSlpPZlpPdGxnY3F3OGR5V2dyOXpFRXZKTHlJc1hWOTl3OS1Uc1JDZDRqaWN4TndISDYyTUFocDJKYm1m?oc=5)
   - Published: Mon, 21 Dec 2026 04:38:00 GMT
 - [Amazon Seller Payment Methods in South Asia: How to Receive Marketplace Payouts - WorldFirst](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTZiYkxNMHhoNkh1alFlNmdrQ3B1SWNWOS1uSUV1d28teUFIcW1YUXo3MmlTdmZMYXV5aHBsX2MzV0lnNmEwR3hQelhPZ2U2VVZFX0M3Q1pkMmdxLWM2VFRGWV9XemZhWGVqbXRndGJ3aWpUQkpRV3B6aFo0b25BMzVKaw?oc=5)
@@ -31,6 +27,8 @@ Updated: 2026-12-23 06:52 UTC
   - Published: Sat, 19 Dec 2026 06:35:35 GMT
 - [Top e-commerce platforms in Singapore [2027] - WorldFirst](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUFXcVZvc1RmWDdKei1VOGZRTjRLZWJnZHJQZ2wyWEZuNmV3cXNtZzY3NDBrcURPaUU5cWtJaWo2ckMyS3diXzUyYTNrbTdxVG9FbUMwZnl6Yi1fTzBIZFd0SmJFVi1fN0paX25jekxzY0tiekJ0Nk5LbXcxNnNtTTJ2eXM3YU4wSFo3M0VvZ1JwcjBCVVVvUFpB?oc=5)
   - Published: Sat, 19 Dec 2026 08:00:00 GMT
+- [12 Best Places to Sell Used Books for Cash in 2026 (Online & Local) - MoneyPantry.com](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UjNIaVluVHB4V3lCU3FhSktzR3I3T1UyS2JSbmdCMFYxRWFuOXc1REtCcVJHYnlQSjFQcXd2SjhMTHhVVGg0YXQwd2V1dUV2TVE?oc=5)
+  - Published: Sun, 20 Dec 2026 07:21:27 GMT
 
 ## Amazon listing SEO advertising
 
@@ -38,12 +36,16 @@ Updated: 2026-12-23 06:52 UTC
   - Published: Tue, 22 Dec 2026 18:13:35 GMT
 - [Amazon Instinct deal separates discovery from checkout - ContentGrip](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZY21RRDktYWdqQlhNM2hOazlBRVg0bk9nN0lKekgtQlR5YU9fQmNlRVVOaXdFZ1J2WXVaUTY5di11am1tTDZaWWFrakN4RjJrQ25aTkIzckFWTkwxa2VLV1NZWFRmdjA?oc=5)
   - Published: Tue, 22 Dec 2026 06:48:45 GMT
+- [Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization - GlobeNewswire](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmd5bXRJalNUR2FvTDFuYXhvMDAwM3daV3Y0a3hNOGRoZGJNbHZqbzJSdmI0aGVtTDlsckJpUFcyMWFkelctY2E2elZYTVBKazZUcXd3R1M2NWtwcHF1ZTV6Y2dEd0E1TzBLMW9GRFRUazBGOUd2ajl6bFhYM1ZpcXF6NjFzMXl3c0RoUkJSd0dJWV9vSmU0STkwcDJ5eWZmWmFmSVZOMXowQkNJZmZRcEJVT01LVlRxd0VxVU9GM3g3cWc1SVRRVFpybzFsYmh0NUg2MXBmY2dCLXlUUlcxSE13M2ZXV2ZvNVdtMGFsQ0xBcDJ4eXc?oc=5)
+  - Published: Thu, 24 Dec 2026 05:39:02 GMT
+- [20+ Free Resources for Small Businesses to Leverage Year-Round - U.S. Chamber of Commerce](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcjYyWFZzdDRiOVBCd3FIblVUYUozRDhQRGIzSlo2emI4THpTRGxIOXdGbEw3N2xMMzJDX3lqdnBoNDdrazZQTzdzTkZERDBEU1J5Mmc4aGlhVWk4ZlVJZnBSWF9hT3Z3X1J2RzVKTmpSQ2ZldVFPSnRnUDVTdnlKNGdmQWMwdw?oc=5)
+  - Published: Mon, 21 Dec 2026 08:00:00 GMT
 - [Ashish Mehta - Co-founder and CEO, Osmos - yespress.io](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OOFcyMUdLcS1kT1hfTkVTd2s1UnhNVElZLWNBblk2VEVzRDNqMHdlRHdHTmVOeDc2NGk0VG0xNV9fa21QcUNV?oc=5)
   - Published: Sun, 20 Dec 2026 01:04:44 GMT
+- [Atlisco Ranks Amazon PPC Partners for 7-8 Figure Sellers - openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNb2J3NF9EbXlrd0picDdILWhXMEozYS1LZUdFdTZnc2xWOG1nczhkaUhnMkdXUDctY1hkWkdYRlNCUlhDOXF6ZWpLQUo0bnJOeV94cHNsWHRFeU91aVlIUE9VSVBnZXJjM2Y0NTVQbzJuc2hmbGdzRmFzSFpsTUs2czM4SEpZbmJTMUNfS2tJcC0zdkdvZTlB?oc=5)
+  - Published: Thu, 24 Dec 2026 05:08:05 GMT
 - [Clear Ads Publishes Guide to Prepare Amazon Main Images Ahead of 19 January 2027 - IT Business Net](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVldaamtfMXBhcXFKVkQtVkRYX0FuZVhsSFJodkJCRHVzUkVSMkViMnFyTUJxNFpZZlFmb3M1Ukd1ODN3bXBVeTNVNHlXdjh3RjdoMEdOajNWczE0bjFKcmJuOVNfRmg5WHlQSlB0TmxxUVhDaDlMMGVjWm5Vejd4dDhyQ3g1QnFCWmpjMGp3eXd4RGNFSGtxdGxzTXlNa1ZBVEhMNnJUUWJWNzkyRTViM2FfX2pzUQ?oc=5)
   - Published: Sun, 20 Dec 2026 03:07:17 GMT
-- [Booscala's 0% Churn Model Sets Bar for Skincare Amazon Agencies - openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcm5TUE8tT1FMbGxyeF8zSkhOYm52WGl3MmlDVlNLQzV4aWxxNzQ2V2Z2eHZQQUdEZXZRenJwNDJxcE9qalFDUHpucFZ1N0o5LTQ2WlpCRjVMcjhhSHZOZkY5d3Z2eTJrQ2g4UzlocmYzZmJuYXJnYkJPU2dEeHFMQ0c2TWUtRzJBbDFEYTEwVnVxbVY0WFY3aTdaN0hpRlE?oc=5)
-  - Published: Sat, 19 Dec 2026 02:16:05 GMT
 - [Amazon SEO Strategy for 2027: Align Organic Search & PPC - AWBI](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFB1UktuNVVXTU1KSlhibHhkLTNJUTVFN0pKMlNGOEM4NkhUZ1dFaU9kbWhpazFaNDhRWHVUY1pmdExzMWdsOHdGWUhqX1FELVl6SXhBQXNpRFh2MWJrZTg5MlYyZ3dhUk82Q3hwbjdPT2hSaVg3dHhMUkVrcGxGNTh0S2tZVnVLSkhXYUpMMzE2b2xaZVY0UUVKRmNvbUpoY1E?oc=5)
   - Published: Thu, 17 Dec 2026 09:21:23 GMT
 
@@ -62,11 +64,13 @@ Updated: 2026-12-23 06:52 UTC
   - Published: Sat, 19 Dec 2026 22:39:03 GMT
 - [FDA in Flux — December 2026 Newsletter | Mintz - Health Care Viewpoints - JD Supra](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkVwNlZXZ1o4Wmc0bFp2ZWliM2ZQZi1IR2VndUxhaWpLUU9JRGxKZV9CR080dUlEQzJCWDd4QzBVUjZvOXpFZXlmRTJiTGQtdWlDckRmNVZiVDFRdFdydkpXdnU4MkNpVlc1NEhqSkZNZmhWQ0dEVlhybHM5aDV6SGNrdXc2dw?oc=5)
   - Published: Mon, 21 Dec 2026 17:22:05 GMT
+- [Amazon to Pay $3.25 Million in Washington Children’s Product Safety Agreement - Dailyfly News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnZCX2xCbzY0dzM0VTBaZ1pXbXAtcmx1VTlqemQ5Z0VteTA1b051R2V4eHh3VTF4dGZ1QzVmWk5GOEp2RXk0NVI1MkFnaW44QmJiRmxzYjJVWDNuM3M5ZERId0VJRXpmTklIWXpMSEluVDg0UHUtZWluamhpNXBIeFdjNUVDR0Fralo5OFlYWG9IUXBNQnY0UGJGMER0NS1Xd3Q1M1hWLW5rTXhHS1cxaW9R?oc=5)
+  - Published: Wed, 23 Dec 2026 21:18:27 GMT
+- [How Much Of Product Compliance Can Retailers Automate? - TechRound](https://news.google.com/rss/articles/CBMiggFBVV95cUxPWklJTWhjU1YyRG1PYjZuc0FnRzNiRm9YTUF4UVpyVThxTzFweDVZQURCTFh3LV9HVTNoTHVMYVA4d0FEcEZLMlhyWWlkT3RsUG9CUWR1d0p0RUdydl9KTzlNdmpKdmN5S3BKSGFxTDhURThaNjlLalZsZzhHaTlNc2tB?oc=5)
+  - Published: Fri, 18 Dec 2026 13:33:28 GMT
 - [Taxbit Deploys AWS-Powered AI Assistant to Automate Enterprise Tax Compliance - FF News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmxSU2hoUGR4MFpOSzVFOF82OVc2ODhXOWVTdTVPRzVuRHN1ZGJZQVJpZzBubWdORXRRNGVSdWJmWWxiN1daeGxiREhnOFRIaEZ3UTRDcVRHUWRHMGRkNTZjdGVGSEdPSmlBb3FFNkJ3WGdSUXhkbTRkSmNpa25kVFBZMHZKc2g0UTZQbjdGRzNsOEtlVnNrLTNMWQ?oc=5)
   - Published: Mon, 21 Dec 2026 18:18:34 GMT
-- [Stakes are high: Amazon urges EU to review current rules before adding new ones - About Amazon Europe](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY2RSdFBSdkpqclJkd2ZmWDZmZWFlWGx4b0Z0ai1rZDBmemxLeDZMZGJhRWtfdVdnZ003SlJ5dmRqeUhDYU0ySl9GSVFRUVRVSUEzaU5hSEZvQ2FOaGgyMVNLVWhqTEI0OHJLd0I2WGowNDBDX2lTaGFoRE02T2hWOVQtb21BVEljZzIzUnNhN053ekNYV0xlN2FGWUd0TGttTW5FQ0tvR3RTTVdZQW5GRFlFLWppVkot?oc=5)
-  - Published: Wed, 16 Dec 2026 17:17:44 GMT
-- [East of England Co-op has partnered with Deliveroo - FreshPlaza](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnN4WFpJOFVxVlNIUzhPaDVCTHozNUdETFhfX1RZbUNUZnpKVERhdVJNWkt3ZmtyR2ZOME9vR1F1QWFya1Vfd3I2UkJIRHN4WDFHejQ5R3YtYXg1UGFrOFY1LURhRmpnOWR5RTl3b2syUUwtSlBLRi14TTJYY1JMVXk2QWVNd0dtV095cFVRdUphWVZ5S3ZQNERBbWMwdmdM?oc=5)
-  - Published: Mon, 21 Dec 2026 13:45:36 GMT
-- [WorldFirst Launches Full-Stack Global Account Service in Malaysia - 경기시사투데이](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdUJlZGVIYmQzUXo3bmQtRENDZ08wZWM5X1hraE1BX2l4eXllWk5wX3RkWkxrMWlTdWx3aXgwY3B2Rlp1Qm5EWnJtVWgxcEx1bTJCZlZIeDVnWXM4c3c?oc=5)
-  - Published: Fri, 18 Dec 2026 06:45:34 GMT
+- [Qcomm, ecomm platforms certify themselves dark pattern-free, independent audit data unavailable - Storyboard18](https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTQxVUVtcXFxaWc3cHZvSEQxbXFQbzFCSVdlUmZDNXhKOTFVbXlXWi16YUdxRUlUTmZac3BVOHVaX2g3SmZ3cTdkMGJ4OFZUT1h1UDdoN1ZqY1JjTDN2ZG1HOWMwWEtlVDBCZ3FRSlFGSDNSaEYzNzkzWmZHR3dfd0tDZ1RNXzh6TzhEVUNnSXZydERwbUdyY1IxNlF6MzhGSWM2X3ZXbkZ1YjdULUhVLUtOcS0zbHJHMTg3dElHYkNMOWtv0gHKAUFVX3lxTE4xTW0xZE5vdEFpZEVVM1FvNDl3YWRGeDFyTFBjQXI5cjFER0pTZ2tYSkhPSVI5SEkzbEFiUkxsUkJXaEppNnM3ZmZ2QkdBdzZKNWI5dVJITTBSbTVzZVlBVUZzdkplMkhLdXdvX0UyT2VucXNsMm1YYVU2cDVWNWIzcWtZWVZtaHdXUzBTLWF1NW5PS1pPNjNzdVJ1N0xveS1TOWNxeTV1U0pVWm5KTHpkWmE2dHlPR2FQNkgxbjJqQndfdktpYzNSWHc?oc=5)
+  - Published: Wed, 23 Dec 2026 07:09:10 GMT
+- [Collect&Go: Cucumber remains the most frequently ordered product - FreshPlaza](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWxkOWhrVjI3LVJLOUYwTTg4UFM3NW9Yd3FJV0pIbTdrUDJ4NTRfd2ZfOW1RYVp2b19LV2w5S0hPQ2tsYS1FY1VzMTBhZmpNM2EzSWtzWDNYT1JTNUhXQlE0UU5TY0M5SC0zaGozUjc2NkQ4bW1UOHcwbFpYcjdsSzhnU0xjTF9UTEZXWElvajdxbV9mMkEyVXZfTmUybGtIY01Gd2R0c0stRGh5aWFUc2JWVE83blRmRkQ0Tnhn?oc=5)
+  - Published: Wed, 23 Dec 2026 20:29:50 GMT
