@@ -1,0 +1,5 @@
+# Actual watchlists, licensed source exports and reports must stay private.
+/private/
+/output/
+__pycache__/
+*.pyc

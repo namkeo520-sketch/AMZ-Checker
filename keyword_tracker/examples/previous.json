@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "marketplace": "US",
+  "keyword": "Demo keyword (synthetic)",
+  "market_context": "Synthetic US test context",
+  "source": "demo_fixture",
+  "captured_at": "2026-12-25T08:15:00+07:00",
+  "pages": [
+    {
+      "page": 1,
+      "status": "complete",
+      "results": [
+        {
+          "asin": "DEMO000002",
+          "position": 1,
+          "placement": "sponsored",
+          "title": "Demo product DEMO000002"
+        },
+        {
+          "asin": "DEMO000001",
+          "position": 2,
+          "placement": "organic",
+          "title": "Demo product DEMO000001",
+          "price": 19.99,
+          "currency": "USD",
+          "bsr": 3000,
+          "bsr_category": "Demo category",
+          "rating": 4.5,
+          "review_count": 10
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "status": "complete",
+      "results": [
+        {
+          "asin": "DEMO000003",
+          "position": 1,
+          "placement": "organic",
+          "title": "Demo product DEMO000003"
+        },
+        {
+          "asin": "DEMO000002",
+          "position": 2,
+          "placement": "organic",
+          "title": "Demo product DEMO000002"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "status": "complete",
+      "results": [
+        {
+          "asin": "DEMO000004",
+          "position": 1,
+          "placement": "organic",
+          "title": "Demo product DEMO000004"
+        }
+      ]
+    }
+  ]
+}
