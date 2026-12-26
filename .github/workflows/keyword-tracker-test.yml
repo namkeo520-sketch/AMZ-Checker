@@ -1,0 +1,32 @@
+name: Keyword Tracker Tests
+
+on:
+  pull_request:
+    paths:
+      - 'keyword_tracker/**'
+      - '.github/workflows/keyword-tracker-test.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: python -m unittest discover -s keyword_tracker/tests -v
+      - name: Generate fixture report
+        run: |
+          python -m keyword_tracker.tracker \
+            --previous keyword_tracker/examples/previous.json \
+            --current keyword_tracker/examples/current.json \
+            --output keyword_tracker/output/demo
+      - name: Validate fixture outputs
+        run: |
+          python -c "import json; from pathlib import Path; p=Path('keyword_tracker/output/demo'); s=json.loads((p/'summary.json').read_text()); assert s['demo'] and s['comparison'] and set(s['pages']) == {'1','2','3'}; assert (p/'results.csv').stat().st_size > 0 and (p/'changes.csv').stat().st_size > 0"
